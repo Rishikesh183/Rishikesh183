@@ -30,53 +30,71 @@ class Rishikesh:
 
 ---
 
+## 💼 Experience
+
+### AI Engineer — SLRI Solutions, Hyderabad, India
+*Oct 2025 – Present*
+- 🧩 Built **SimplyMe**, social platform on 14-microservice Turborepo monorepo; real-time Messenger via WebSockets + Redis Pub/Sub for multi-instance socket stability & horizontal scaling
+- 🔔 Designed live notification system (messages, posts, live streams, reshares) and host-to-peer video streaming via Cloudflare WebRTC
+- 🎨 Built **SlideOn AI**, LLM-powered PPT/Spreadsheet generator with third-party connectors via Composio; built rich frontend viewers for generated assets
+- 🎙️ Built **SimplyOffer** voice agent pipeline (TTS: Smallest.ai · STT: Gemini · LLM: OpenAI), architecture cut latency to 20–30ms; migrated frontend React.js → Next.js 15
+- ⚙️ Wrote candidate/job data APIs in NestJS; designed 5-bucket feed algorithm, Explore page (trending posts), auth system with email verification
+
+### AI Engineer Intern — SLRI Solutions, Hyderabad, India
+*Jul 2025 – Sep 2025*
+- 🤖 Built AI Avatar (HeyGen + LLM responses) presenting PPT slides; built AI chatbot frontend in React.js integrated with backend APIs
+- 📊 Built Angular dashboards for SmartCompaire, integrated chatbot into dashboard UI
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%">
 
-### 🎓 SkillForge AI
-**AI-powered Learning Management System**
-- 🤖 Mock interviews with AI feedback
-- 📄 PDF generation & Interview Q&A
-- 🛠️ React · Firebase · Clerk · Shadcn UI
+### 🔁 DevLoop
+**AI-Powered Auto-Incident-Resolution System**
+- 🤖 Sentry crash → dual-LLM root-cause + fix pipeline
+- 🐳 Docker sandbox test, auto GitHub PR, Slack notify
+- 🛠️ FastAPI · Next.js 15 · OpenRouter · Supabase
 
-[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white)](https://ai-learner-nu.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rishikesh183/devloop)
 
 </td>
 <td width="50%">
 
-### 🏏 CricTrack
-**SRH Fan App — Live Scores & News**
-- ⚡ Real-time cricket score updates
-- 📰 Fan-focused news experience
-- 🛠️ React · Tailwind CSS · Clerk
+### 🧭 JobPilot
+**AI-Powered Automated Job Search Platform**
+- 🔍 Adzuna job discovery + LLM match scoring
+- 🏢 Automated company research via Browserbase/Stagehand
+- 🛠️ Next.js 16 · React 19 · InsForge · OpenRouter
 
-[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white)](https://bleedorangism.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rishikesh183/job-pilot)
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 🔍 Truth Lens
-**Fake News Detection System**
-- 🧠 Naive Bayes · Random Forest · Transformers
-- ⚡ Real-time classification
-- 🛠️ Python · ML · NLP
+### 🎓 SkillForge AI
+**AI-Powered Interview Prep Platform**
+- 🤖 Gemini-powered real-time personalized feedback
+- 📄 Firebase auth, Clerk, cloud storage, PDF generation
+- 🛠️ React · TypeScript · Next.js · Firebase · Clerk
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rishikesh183)
+[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white)](https://ai-learner-nu.vercel.app/)
 
 </td>
 <td width="50%">
 
-### ☕ GetMeAChai
-**Creator Funding Platform**
-- 💰 Support creators directly
-- 🛠️ JavaScript · Full Stack
+### 📊 Smart-ATS
+**AI Candidate Ranking System**
+- 🔍 Hybrid retrieval: FAISS + BM25 + Reciprocal Rank Fusion
+- 🕵️ LLM scoring, honeypot fake-profile detection, ranks 100k candidates
+- 🛠️ Python · OpenAI Embeddings · gpt-4o-mini
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rishikesh183/GetMeAChai)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rishikesh183/smart-ats)
 
 </td>
 </tr>
